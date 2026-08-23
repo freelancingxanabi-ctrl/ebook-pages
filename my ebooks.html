@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>UNHOLY AUTHOR | 18+ Romance Ebooks</title>
+
+<meta name="description"
+content="Discover mature 18+ romance ebooks by Xanabi featuring powerful CEOs, contract marriages, dramatic relationships and unforgettable love stories.">
+
+<style>
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            #242424 0%,
+            #0d0d0d 35%,
+            #050505 70%,
+            #000000 100%
+        );
+
+    color: #ffffff;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.navbar {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 25px 7%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    z-index: 10;
+}
+
+.logo {
+    color: #d8b36a;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+}
+
+.nav-link {
+    color: #bdbdbd;
+
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    transition: .3s;
+}
+
+.nav-link:hover {
+    color: #d8b36a;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    min-height: 92vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 120px 20px 80px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 700px;
+
+    height: 700px;
+
+    background: rgba(216,179,106,.07);
+
+    border-radius: 50%;
+
+    filter: blur(140px);
+}
+
+.hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 900px;
+}
+
+
+/* 18+ Label */
+
+.mature-top {
+    display: inline-block;
+
+    padding: 9px 18px;
+
+    border: 1px solid rgba(216,179,106,.45);
+
+    border-radius: 30px;
+
+    color: #d8b36a;
+
+    background: rgba(255,255,255,.02);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 25px;
+}
+
+.small-title {
+    color: #95835e;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    letter-spacing: 5px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 92px);
+
+    line-height: .92;
+
+    text-transform: uppercase;
+
+    letter-spacing: 3px;
+}
+
+.gold {
+    color: #d8b36a;
+}
+
+.hero-text {
+    max-width: 680px;
+
+    margin: 30px auto;
+
+    color: #999999;
+
+    font-size: 18px;
+}
+
+.hero-button {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 16px 36px;
+
+    background: #d8b36a;
+
+    color: #080808;
+
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+    border-radius: 3px;
+
+    transition: .3s;
+}
+
+.hero-button:hover {
+    background: #ffffff;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 35px rgba(216,179,106,.2);
+}
+
+
+/* =========================================================
+   BOOK COLLECTION
+========================================================= */
+
+.books-section {
+    max-width: 1250px;
+
+    margin: auto;
+
+    padding: 100px 25px;
+}
+
+.section-heading {
+    text-align: center;
+
+    margin-bottom: 65px;
+}
+
+.section-eyebrow {
+    color: #a99162;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-size: 45px;
+
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #777777;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   BOOK GRID
+========================================================= */
+
+.books {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 35px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   BOOK CARD
+========================================================= */
+
+.book-card {
+    background:
+        linear-gradient(
+            145deg,
+            #181818,
+            #090909
+        );
+
+    border: 1px solid #282828;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.75);
+
+    transition:
+        transform .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(216,179,106,.45);
+
+    box-shadow:
+        0 30px 85px rgba(0,0,0,.9);
+}
+
+
+/* =========================================================
+   BOOK COVER
+========================================================= */
+
+.cover-container {
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #111111,
+            #050505
+        );
+
+    text-align: center;
+}
+
+.book-cover {
+    display: block;
+
+    width: 100%;
+
+    max-width: 350px;
+
+    aspect-ratio: 2 / 3;
+
+    object-fit: cover;
+
+    margin: auto;
+
+    border-radius: 5px;
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.8);
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease;
+}
+
+.book-card:hover .book-cover {
+    transform: scale(1.025);
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.95);
+}
+
+
+/* =========================================================
+   BOOK INFO
+========================================================= */
+
+.book-info {
+    padding: 30px;
+}
+
+
+/* 18+ Badge */
+
+.mature-badge {
+    display: inline-block;
+
+    padding: 7px 12px;
+
+    margin-bottom: 14px;
+
+    background: #0d0d0d;
+
+    border: 1px solid #4a3a20;
+
+    border-radius: 3px;
+
+    color: #d8b36a;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+}
+
+.genre {
+    color: #858585;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+}
+
+.book-title {
+    color: #ffffff;
+
+    font-size: 27px;
+
+    line-height: 1.15;
+
+    margin: 10px 0 15px;
+}
+
+.book-description {
+    color: #929292;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    margin-bottom: 26px;
+}
+
+
+/* =========================================================
+   AMAZON BUTTON
+========================================================= */
+
+.amazon-button {
+    display: block;
+
+    width: 100%;
+
+    padding: 15px 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e0bd73,
+            #b68a43
+        );
+
+    color: #080808;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.2px;
+
+    text-transform: uppercase;
+
+    border-radius: 3px;
+
+    transition: .3s;
+}
+
+.amazon-button:hover {
+    background: #ffffff;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 25px rgba(216,179,106,.2);
+}
+
+
+/* =========================================================
+   18+ NOTICE
+========================================================= */
+
+.age-notice {
+    max-width: 850px;
+
+    margin: 10px auto 90px;
+
+    padding: 28px;
+
+    text-align: center;
+
+    background: #090909;
+
+    border-top: 1px solid #342b1b;
+
+    border-bottom: 1px solid #342b1b;
+}
+
+.age-notice strong {
+    color: #d8b36a;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+}
+
+.age-notice p {
+    margin-top: 8px;
+
+    color: #777777;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   ABOUT AUTHOR
+========================================================= */
+
+.about {
+    max-width: 850px;
+
+    margin: 0 auto 90px;
+
+    padding: 70px 25px;
+
+    text-align: center;
+
+    border-top: 1px solid #222222;
+
+    border-bottom: 1px solid #222222;
+}
+
+.about-small {
+    color: #a99162;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+}
+
+.about h2 {
+    font-size: 38px;
+
+    line-height: 1.15;
+
+    margin: 15px 0;
+}
+
+.about p {
+    color: #888888;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    padding: 45px 20px;
+
+    text-align: center;
+
+    background: #000000;
+
+    color: #555555;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .books {
+        grid-template-columns: 1fr;
+
+        max-width: 520px;
+
+        margin: auto;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .navbar {
+        padding: 20px;
+    }
+
+    .hero {
+        min-height: 85vh;
+
+        padding-left: 18px;
+
+        padding-right: 18px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-text {
+        font-size: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .book-info {
+        padding: 24px;
+    }
+
+    .book-title {
+        font-size: 25px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     ✏️ EDIT YOUR 6 LINKS HERE
+     
+     ONLY CHANGE THE TEXT BETWEEN THE QUOTES.
+========================================================= -->
+
+<script>
+
+/* =========================
+   BOOK 1
+========================= */
+
+const BOOK1_COVER =
+"https://i.postimg.cc/zBX23fZJ/vk-ZTI.jpg";
+
+const BOOK1_AMAZON =
+"https://a.co/d/0fefBuZv";
+
+
+/* =========================
+   BOOK 2
+========================= */
+
+const BOOK2_COVER =
+"https://i.postimg.cc/5t5Vdjbx/Chat-GPT-Image-Aug-23-2026-01-44-08-PM.png";
+
+const BOOK2_AMAZON =
+"https://a.co/d/0anXOuOD";
+
+
+/* =========================
+   BOOK 3
+========================= */
+
+const BOOK3_COVER =
+"https://i.postimg.cc/Njc3BBMM/2BWe-O.jpg";
+
+const BOOK3_AMAZON =
+"https://a.co/d/0er1kTzS";
+
+</script>
+
+
+<!-- =========================================================
+   NAVIGATION
+========================================================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        U-Author
+    </div>
+
+    <a href="#books" class="nav-link">
+        Explore Books
+    </a>
+
+</nav>
+
+
+<!-- =========================================================
+   HERO
+========================================================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="mature-top">
+            🔞 18+ MATURE ROMANCE
+        </div>
+
+        <div class="small-title">
+            Romance • Drama • Desire
+        </div>
+
+        <h1>
+            Stories That
+            <br>
+            <span class="gold">Break The Rules</span>
+        </h1>
+
+        <p class="hero-text">
+            Step into a world of powerful CEOs, complicated relationships,
+            contract marriages, emotional tension and unforgettable
+            romance created for mature readers.
+        </p>
+
+        <a href="#books" class="hero-button">
+            Explore The Collection
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+   BOOK COLLECTION
+========================================================= -->
+
+<section class="books-section" id="books">
+
+    <div class="section-heading">
+
+        <div class="section-eyebrow">
+            Author's ROMANCE COLLECTION
+        </div>
+
+        <h2>
+            Featured Ebooks
+        </h2>
+
+        <p>
+            Mature romance stories for readers 18 and above.
+        </p>
+
+    </div>
+
+
+    <div class="books">
+
+
+        <!-- =================================================
+             BOOK 1
+        ================================================== -->
+
+        <article class="book-card">
+
+            <div class="cover-container">
+
+                <img
+                    id="cover1"
+                    src=""
+                    alt="CEO and Her Stepbrother ebook cover"
+                    class="book-cover"
+                >
+
+            </div>
+
+            <div class="book-info">
+
+                <div class="mature-badge">
+                    🔞 18+ MATURE READERS
+                </div>
+
+                <div class="genre">
+                    Romance • Drama
+                </div>
+
+                <h3 class="book-title">
+                    CEO and Her Stepbrother
+                </h3>
+
+                <p class="book-description">
+                    A mature romance filled with intense emotions,
+                    complicated relationships, secrets and dramatic
+                    choices that could change everything.
+                </p>
+
+                <a
+                    id="amazon1"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="amazon-button"
+                >
+                    BUY EBOOK ON AMAZON KINDLE
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- =================================================
+             BOOK 2
+        ================================================== -->
+
+        <article class="book-card">
+
+            <div class="cover-container">
+
+                <img
+                    id="cover2"
+                    src=""
+                    alt="Contract Marriage ebook cover"
+                    class="book-cover"
+                >
+
+            </div>
+
+            <div class="book-info">
+
+                <div class="mature-badge">
+                    🔞 18+ MATURE READERS
+                </div>
+
+                <div class="genre">
+                    Contract Romance
+                </div>
+
+                <h3 class="book-title">
+                    Contract Marriage
+                </h3>
+
+                <p class="book-description">
+                    He needed a wife. She needed a deal.
+                    A marriage on paper becomes something neither
+                    of them expected.
+                </p>
+
+                <a
+                    id="amazon2"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="amazon-button"
+                >
+                    BUY EBOOK ON AMAZON KINDLE
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- =================================================
+             BOOK 3
+        ================================================== -->
+
+        <article class="book-card">
+
+            <div class="cover-container">
+
+                <img
+                    id="cover3"
+                    src=""
+                    alt="CEO's Perfect Husband ebook cover"
+                    class="book-cover"
+                >
+
+            </div>
+
+            <div class="book-info">
+
+                <div class="mature-badge">
+                    🔞 18+ MATURE READERS
+                </div>
+
+                <div class="genre">
+                    CEO • Romance
+                </div>
+
+                <h3 class="book-title">
+                    CEO's Perfect Husband
+                </h3>
+
+                <p class="book-description">
+                    When a powerful CEO searches for the perfect husband,
+                    love has a way of rewriting every rule in this
+                    mature romance.
+                </p>
+
+                <a
+                    id="amazon3"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="amazon-button"
+                >
+                    BUY EBOOK ON AMAZON KINDLE
+                </a>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+   AGE NOTICE
+========================================================= -->
+
+<section class="age-notice">
+
+    <strong>
+        🔞 18+ MATURE READERS ONLY
+    </strong>
+
+    <p>
+        This collection is intended for adult readers aged 18 and above.
+        Please check each individual book's content description before purchasing.
+    </p>
+
+</section>
+
+
+<!-- =========================================================
+   ABOUT Unholy Author
+========================================================= -->
+
+<section class="about">
+
+    <div class="about-small">
+        Written by Xanabi
+    </div>
+
+    <h2>
+        Enter A World Of Complicated Love
+    </h2>
+
+    <p>
+        From contract marriages and powerful CEOs to complicated
+        relationships and emotional twists, Xanabi's stories are
+        created for readers who love dramatic romance and
+        unforgettable characters.
+    </p>
+
+</section>
+
+
+<!-- =========================================================
+   FOOTER
+========================================================= -->
+
+<footer>
+
+    © 2026 Unholy • 18+ Romance Ebooks
+
+</footer>
+
+
+<!-- =========================================================
+   JAVASCRIPT
+========================================================= -->
+
+<script>
+
+/* =========================================================
+   LOAD BOOK COVER IMAGES
+========================================================= */
+
+document.getElementById("cover1").src = BOOK1_COVER;
+
+document.getElementById("cover2").src = BOOK2_COVER;
+
+document.getElementById("cover3").src = BOOK3_COVER;
+
+
+/* =========================================================
+   LOAD AMAZON LINKS
+========================================================= */
+
+document.getElementById("amazon1").href = BOOK1_AMAZON;
+
+document.getElementById("amazon2").href = BOOK2_AMAZON;
+
+document.getElementById("amazon3").href = BOOK3_AMAZON;
+
+</script>
+
+
+</body>
+</html>
+```
